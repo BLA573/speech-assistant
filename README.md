@@ -129,12 +129,6 @@ Then:
 - Search and Maps open in your default browser.
 - Errors from the process are appended to `rcogniz.log`.
 
-## Known limitations / potential improvements
-
-- Function name typo: `recored_audio` (works, but could be renamed to `record_audio` for clarity).
-- Temporary file naming in `speak()` currently creates random names like `1234.mp3`; startup cleanup targets `voice_*.mp3`, so old random files are not fully covered.
-- `pygame.mixer.init()` is called every time `speak()` runs; initializing once would be more efficient.
-- Language-specific command matching could be added for `am` and `ja` command words.
 
 ## Project files
 
